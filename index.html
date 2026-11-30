@@ -1,0 +1,849 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+      <meta name="author" content="Sai Puppala">
+      <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
+      <meta property="og:title" content="About | Sai Puppala">
+      <title>Sai Puppala | Home</title>
+	    <link rel="icon" href="images/sp.png" type="image/png" />
+
+ <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- Bootstrap 4 CSS. This is for the alpha 3 release of Bootstrap 4. This should be updated when Bootstrap 4 is officially released. -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+      
+    <!-- Custom CSS: You can use this stylesheet to override any Bootstrap styles and/or apply your own styles -->
+    <link href="css/custom.css" rel="stylesheet">
+    
+    <!-- For icons -->
+    <link href="css/font-awesome-4.6.3/css/font-awesome.min.css" rel="stylesheet">
+
+	  <style>
+	   .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 15px auto;
+        }
+        .card-container ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 4px;
+			
+        }
+        .card-container li {
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 10px;
+            text-align: left;
+            transition: transform 0.3s, box-shadow 0.3s;
+            width: calc(50% - 20px); /* Two cards per row */
+        }
+        .card-container li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+       
+        .card-container i {
+            font-size: 1.5em;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        .description {
+            background-color: #fff;
+            border-radius: 4px;
+            box-shadow: 0 4px 4px rgba(0.1, 0.1, 0.1, 0.1);
+            padding: 1px;
+			padding-left: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .what {
+            font-size: 1.1em;
+            color: #3A5C2D;
+            margin-bottom: 1px;
+        }
+        .where {
+            font-size: 1em;
+            color: #555;
+        }
+        .where i {
+            color: #000000;
+        }
+		.scroll-container {
+			width: auto; /* You can specify a fixed width if desired */
+			height: 300px; /* Height of the scroll area */
+			overflow: auto; /* Enable manual scrolling */
+			border: 1px solid #ccc; /* Optional border */
+			position: relative;
+		}
+
+		.scroll-list {
+			/* Removed position: absolute and animation */
+		}
+
+		.list-item {
+			padding: 10px;
+			border-bottom: 1px solid #ccc; /* Optional item separator */
+			background-color: #ffffff; /* Optional background color */
+			font-size: 13px
+		}
+		.badge-primary {
+            background-color: #e0ffe0; /* Primary color */
+            color: black; /* Text color */
+            padding: 0.15em 0.5em; /* Padding for better appearance */
+            border-radius: 0.15rem; /* Rounded corners */
+			border: 1px solid black;
+        }
+
+/* Custom styles for the header */
+.custom-header {
+    display: flex; /* Use flexbox for layout */
+    align-items: center; /* Vertically center items */
+    background-color: #182952; /* Light background */
+    border: none; /* Remove default border */
+    border-bottom: 1px solid green; /* Add a green bottom border */
+    padding: 0; /* Decrease top and bottom padding to reduce height */
+    height: 62px; /* Set a fixed height for the header */
+}
+
+.custom-header .navbar-brand {
+    padding: 0; /* Decrease padding for brand */
+    font-size: 18px; /* Keep the font size for the brand */
+    display: flex; /* Use flex to align logo and text */
+    align-items: center; /* Center items vertically */
+    margin-right: auto; /* Push navbar to the right */
+	margin-left: 25px;
+}
+
+.custom-header .navbar-brand img {
+    height: 42px; /* Adjust logo height */
+    width: 110%; /* Maintain aspect ratio */
+}
+
+.custom-header .navbar-nav {
+    display: flex; /* Use flex for navbar items */
+    margin-left: auto; /* Push the nav items to the right */
+    list-style: none; /* Remove default list styles */
+    padding: 0; /* Remove padding */
+    flex-grow: 1; /* Allow nav to grow */
+}
+
+.custom-header .navbar-nav > li {
+    flex: 1; /* Allow each item to grow equally */
+    text-align: center; /* Center text within each li */
+    display: flex; /* Use flexbox for li to align items */
+    align-items: center; /* Center items vertically */
+}
+
+.custom-header .navbar-nav > li > a {
+    color: #ffffff; /* Dark text color */
+    font-size: 14px; /* Font size for nav links */
+    line-height: 80px; /* Align text vertically in the navbar */
+    padding: 0 10px; /* Add some horizontal padding */
+    text-decoration: none; /* Remove underline from links */
+    display: flex; /* Make the anchor fill the li */
+    align-items: center; /* Center items */
+    white-space: nowrap; /* Prevent text from wrapping */
+	margin-top: -40px; /* Move items up slightly */
+}
+
+.custom-header .navbar-nav > li > a > span {
+    display: flex; /* Use flex for icon and text */
+    align-items: center; /* Center items vertically */
+}
+
+.custom-header .navbar-nav > li > a > span i { /* Icon styling */
+    margin-right: 10px; /* Space between icon and text */
+}
+
+.custom-header .navbar-nav > li > a:hover {
+    color: #ffc107; /* Gold color on hover */
+}
+
+.custom-header .navbar-toggle {
+    background-color: transparent; /* Transparent background for the toggle button */
+    border: none; /* Remove border */
+    float: right; /* Move toggle button to the right */
+}
+
+.custom-header .navbar-toggle .icon-bar {
+    background-color: black; /* Black icon bars */
+}
+
+.navbar-nav li.active-new a {
+   background-color: #182952; /* Change to desired highlight color */
+	color: yellow;
+	height: 50px; /* Set the desired height */
+    line-height: 50px; /* Center text vertically */
+	
+}
+
+.flex-container {
+    display: flex; /* Use Flexbox for layout */
+    align-items: center; /* Center items vertically */
+}
+.certification-container {
+    overflow-x: hidden; /* Hide horizontal scroll by default */
+    white-space: nowrap; /* Prevent images from wrapping to the next line */
+    padding: 10px 0; /* Add some vertical padding */
+    transition: overflow-x 0.3s ease; /* Smooth transition for overflow */
+}
+
+.certification-container:hover {
+    overflow-x: auto; /* Enable horizontal scrolling on hover */
+}
+
+.certification-images {
+    display: inline-block; /* Allows the container to shrink to fit the images */
+}
+
+.cert-logo {
+    height: 100px; /* Set a height for the images */
+    margin-right: 10px; /* Space between images */
+    cursor: pointer; /* Change cursor to pointer on hover */
+}
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0, 0, 0, 0.8); /* Black w/ opacity */
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%; /* Adjust width as needed */
+    max-width: 700px; /* Maximum width */
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: lightgray;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+ .social-icons {
+            display: flex;
+            flex-wrap: wrap; /* Allow items to wrap to the next line */
+            justify-content: center; /* Center the icons horizontally */
+            list-style: none; /* Remove bullet points */
+            padding: 0; /* Remove padding */
+        }
+        .social-icons li {
+            margin: 10px; /* Space between icons */
+        }
+        .social-icons a {
+            text-decoration: none; /* Remove underline */
+            color: #000; /* Default icon color */
+            font-size: 20px; /* Icon size */
+            transition: color 0.3s; /* Smooth color transition */
+        }
+        .social-icons a:hover {
+            color: #0077b5; /* Change color on hover */
+        }
+
+.certs-logo {
+    width: 80px; /* Set a desired width */
+    height: auto; /* Maintain aspect ratio */
+    max-height: 80px; /* Set a maximum height */
+    object-fit: contain; /* Ensure the image scales properly */
+}
+	
+	.social-icon li {
+            margin: 0; /* Space between icons */
+        }
+		
+		 .social-icon {
+            display: flex;
+            flex-wrap: wrap; /* Allow items to wrap to the next line */
+            justify-content: center; /* Center the icons horizontally */
+            list-style: none; /* Remove bullet points */
+            padding: 0; /* Remove padding */
+        }
+
+    </style>
+
+</head>
+
+<body>
+   <nav id="topNav" class="navbar navbar-default custom-header">
+		   <a class="navbar-brand" href="#"><span>
+					<img src="images/siu_logo.png"/>
+					</span></a>
+        <div class="container">
+           
+        <div class="collapse navbar-toggleable-sm" id="navbar">
+
+ 
+			
+            <ul class="nav navbar-nav navbar-right"> 
+				<li class="active-new"><a href="index.html"><span><i class="fa fa-home" aria-hidden="true"></i> <b>Home</b></span></a></li>
+				<li><a href="publication.html"><span><i class="fa fa-flask" aria-hidden="true"></i> <b>Publications</b></span></a></li>
+				<li><a href="teaching.html"><span><i class="fa fa-book" aria-hidden="true"></i> <b>Teaching</b></span></a></li>
+				<li><a href="service.html"><span><i class="fa fa-user" aria-hidden="true"></i> <b>Service</b></span></a></li>
+				<li><a href="recognitions.html"><span><i class="fa fa-star" aria-hidden="true"></i> <b>Recognitions</b></span></a></li>
+				<li><a href="https://scholar.google.com/citations?user=VjEGZJoAAAAJ"><span><i class="fa fa-link" aria-hidden="true"></i> <b>Google Scholar</b></span></a></li>
+			</ul>
+
+        </div>
+    </div>
+
+    </nav>
+	
+	
+	
+	
+   
+
+
+    
+
+<div class="container-fluid">
+
+		<!-- Left Column -->
+		<div class="col-sm-3">
+
+			<!-- List-Group Panel -->
+			<div class="card">
+				<div class="card-header p-b-0">
+					<h5 class="card-title">
+					<img class="img-responsive" alt="Sai Puppala" src="images/profile.jpg" width="100%" />
+					</h5>
+				</div>
+				<h5 style="text-align: center;"><strong>Sai Puppala, Ph.D.</strong></h5>
+				<div class="card-text">
+					<b>Assistant Professor</b>
+<!--					<br><a href="https://www.cs.utep.edu/stalukder/supremelab/"><b>S</b>ec<b>u</b>rity and <b>Pr</b>ivacy <b>E</b>nhanced <b>M</b>achine L<b>e</b>arning Lab</a>-->
+                     <br>Cramer 226, Computer Science and Engineering
+                     <br>New Mexico Institute of Mining and Technology
+                     <br><i class="fa fa-phone" aria-hidden="true"></i> (575) 835-5194
+                     <br><i class="fa fa-envelope" aria-hidden="true"></i> <a href="https://www2.cs.siu.edu/~stalukder/mailto:sai.puppala@nmt.edu">sai.puppala@nmt.edu</a>
+
+				</div>
+				<hr>
+					<div class="card-text">
+					<ul class="social-icons">
+					 <li><a href="https://www.linkedin.com/in/sai-p-7bab141b2/" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+					<li><a href="https://scholar.google.com/citations?user=VjEGZJoAAAAJ&hl=en" target="_blank"><i class="fas fa-book-reader"></i></a></li>
+					<li><a href="https://orcid.org/0009-0008-0334-5756" target="_blank"><i class="fab fa-orcid"></i></a></li>
+					<li><a href="https://www.researchgate.net/profile/Sai-Puppala-5?_sg=WdqImkPeRl54mr4klyYRl1fW-ZHe-Wb8Ww9Dxc65oI4Cdv2EI5r2zdlgFjaKTrVkvnFKg2422aYvFYA&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6Il9kaXJlY3QiLCJwYWdlIjoiX2RpcmVjdCJ9fQ" target="_blank"><i class="fab fa-researchgate"></i></a></li>
+					<li><a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a></li>
+					<li><a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a></li>
+					</ul>
+					</div>
+			
+
+				
+			</div>
+			
+			<!-- Text Panel -->
+			<div class="card">
+				<div class="card-header p-b-0">
+					<h5 class="card-title"> Research Interests</h5>
+				</div>
+
+				<div class="card-block">
+					<ul>
+    <li>
+        <p><strong>Federated Learning - </strong>
+        Federated learning trains machine learning models across many devices or institutions without centralizing raw data. Each participant trains locally and shares only model updates, which keeps sensitive data where it originated. My research covers privacy-preserving aggregation, robustness to heterogeneous and non-IID data, communication efficiency, and defenses against malicious participants. The goal is collaborative AI that is both effective and respectful of data ownership.</p>
+    </li>
+    <hr>
+    <li>
+        <p><strong>Agentic AI and Multi-Agent Systems - </strong>
+        Agentic AI systems plan, reason, use tools, and take actions toward goals with limited human supervision. When multiple agents interact, they can cooperate, negotiate, or compete, which creates new capabilities and new risks. I study how to design, coordinate, and evaluate such agents. My focus is on reliability, accountability, and secure communication between agents operating in open environments.</p>
+    </li>
+    <hr>
+    <li>
+        <p><strong>Robust and Trustworthy AI - </strong>
+        For AI to be adopted responsibly, it must be reliable, transparent, and fair. I explore methods that improve model robustness to distribution shift and noise, quantify uncertainty, and provide interpretable explanations for decisions. This work aims to build AI systems that users and stakeholders can understand, verify, and trust.</p>
+    </li>
+    <hr>
+    <li>
+        <p><strong>Quantum Cryptography - </strong>
+        Quantum computing threatens many of today's widely used cryptographic schemes. Quantum mechanics also enables new forms of secure communication, such as quantum key distribution. I study quantum-secure protocols, post-quantum cryptographic approaches, and their integration with AI-driven systems. This work aims to protect data and communications against both classical and quantum adversaries.</p>
+    </li>
+</ul>
+				</div>
+			</div>
+
+			
+				
+		</div><!--/Left Column-->
+  
+  
+		<!-- Center Column -->
+		<div class="index-col-sm-6">
+		
+			<!-- Alert -->
+			<div class="alert alert-success alert-dismissible" role="alert">
+			<h5><i>Introduction</i></h5>
+			</div>		
+		
+			<!-- Articles -->
+			<div class="row">
+				<div class="bio">
+<p>
+Sai Puppala is an Assistant Professor in the Computer Science and Engineering at New Mexico Tech. His research sits at the intersection of Artificial Intelligence (AI), Machine Learning (ML), and cybersecurity, and focuses on developing robust, adaptive, and secure intelligent systems. His current interests include federated learning, agentic AI and multi-agent systems, adversarial machine learning and LLM safety, robust and trustworthy AI, applied AI for safety-critical systems, and quantum cryptography. He earned his Ph.D. in Computer Science and Engineering from Southern Illinois University Carbondale.
+<br/><br/>
+Sai has authored over 60 peer-reviewed publications in prestigious journals and top-tier conferences. His work has appeared at highly regarded venues including the NeurIPS, PETS, AAAI, ICMLA, ICWSM, the IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM), and the IEEE 48th Annual Computers, Software, and Applications Conference (COMPSAC). His research has also received media attention for its relevance and impact on technology and society.
+<br/><br/>
+Before joining the faculty, Sai worked as a Research Engineering for many fortune 100 companies. In that role, he applied his expertise in Big Data, Machine Learning, and Cloud Services to complex problems in Manufacturing, Transportation, and Healthcare, and contributed to influential projects, including some involving Google Cloud Services. He holds certifications as a Machine Learning, Solutions Architect and Data Engineer. This industry experience gives him a strong foundation in data engineering, data processing, and analytics, and it informs his focus on building scalable, efficient, and secure solutions.
+<br/><br/>
+Combining academic research with practical industry experience, Sai approaches problems through data analysis, machine learning model development, and software engineering. He is dedicated to advancing methods that address data security, privacy, and adaptiveness. His goal is intelligent systems that remain resilient, reliable, and trustworthy against emerging threats in an increasingly interconnected world. As an Assistant Professor, he is committed to mentoring students, fostering interdisciplinary collaboration, and pushing the boundaries of knowledge and application in AI and cybersecurity.
+</p>
+</div>
+			</div>
+			
+			
+			<hr>      
+				<div class="row">
+				<h5><i>Research updates</i></h5>
+            <div class="scroll-container">
+				<div class="scroll-list">
+				
+<!-- 				<div class="list-item"><i class="fa fa-newspaper-o" aria-hidden="true"></i> <b>Journal paper published in JCR Q1 Agriculture</b> venue got featured as a news article on <b><span style="color: #3A5C2D;">Devdiscourse</span></b>, a major international news platform.</div>
+ -->
+				<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Two</b> of our papers got accepted for CS top conference <b><span style="color: #3A5C2D;"> NeurIPS 2026</span></b><span class="badge badge-primary">Acceptance Rate: <b>15%</b></span></div>
+				<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Four</b> of our papers got accepted for CS reputed conference <b><span style="color: #3A5C2D;"> AAAI 2026</span></b></div>
+
+				<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>One</b> of my paper got accepted for top journal in agriculture field at<b><span style="color: #3A5C2D;"> Agronomy </span></b><span class="badge badge-primary">GScholar Rank: <b>2</b></span></div>
+
+				<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Six</b> of our papers got accepted for top journal <b><span style="color: #3A5C2D;"> American Nuclear Society </span></b></div> 
+
+
+				<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>One</b> of my paper got accepted for top journal in agriculture field at<b><span style="color: #3A5C2D;"> Agriculture </span></b><span class="badge badge-primary">GScholar Rank: <b>3</b></span></div>
+				
+				
+				<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Awarded</b> grant writing certificate from Center for Continuing Education At<b><span style="color: #3A5C2D;"> University of Georgia</span></b></div> 
+				
+				
+				<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Five</b> of our papers got accepted in American Nuclear Society conference <b><span style="color: #3A5C2D;">ANS I&P 2025</span></b></div> 
+				
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Four</b> of our papers got accepted in one of the reputed conference <b><span style="color: #3A5C2D;">COMPSAC 2024</span></b> <span class="badge badge-primary">Acceptance Rate: <b>22%</b></span></div> 
+					
+					
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i>  <b>One</b> of my paper got accepted in <b><span style="color: #3A5C2D;">ICMLA 2024</span></b> Conference <span class="badge badge-primary">Acceptance Rate: <b>18%</b></span></div>
+					
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Four</b> of our papers got accepted in one of the reputed conferences in social networks <b><span style="color: #3A5C2D;">ASONAM 2024</span></b><span class="badge badge-primary">Acceptance Rate: <b>25%</b></span></div>
+					
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> Served as Meta Reviewer for Conference <b><span style="color: #3A5C2D;">PacificVis 2025</span></b></div>
+					
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Seven</b> of our book chapters got published in the book "Data-driven approaches to Medical Imaging" by <b><span style="color: #3A5C2D;">Springer.</span></b></div>
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>One</b> of my paper got accepted in <b><span style="color: #3A5C2D;">ICMLA 2024</span></b>, one of the top tier conferences in Machine Learning.<span class="badge badge-primary">Acceptance Rate: <b>17%</b></span></div>
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Three</b> of our papers got accepted in <b><span style="color: #3A5C2D;">ACM/IEEE ASONAM 2023</span></b>, one of the top tier conferences in social network analysis.</div>
+					
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Awarded</b> Associater Machine Learning Certification from <b><span style="color: #3A5C2D;">Amazon Web Services</span></b></div> 
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>One</b> of our paper got accepted in <b><span style="color: #3A5C2D;">ICWSM 2024</span></b>, one of the top tier conferences in Social Media <span class="badge badge-primary">Acceptance Rate: <b>12%</b></div>
+					
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Three</b> of our papers got accepted in <b><span style="color: #3A5C2D;">ANS 2024</span></b>, one of the top tier Journals in Nuclear Sceince.</div>
+					
+					<div class="list-item"><i class="fa fa-space-shuttle" aria-hidden="true"></i> <b>Awarded</b> Associate Solutions Architecture from <b><span style="color: #3A5C2D;">Amazon Web Services</span></b></div> 
+				</div>
+			</div>
+			</div>
+			<br/>
+		<div class="row">
+    <h5><i>Recent Certifications</i></h5>
+    <div class="certification-container">
+        <div class="certification-images">
+			
+            <img src="images/aws_ml.png" alt="Databricks Logo" class="cert-logo" onclick="openModal('images/aws_ml.png')">
+			<img src="images/grant.png" alt="Databricks Logo" class="cert-logo" onclick="openModal('images/grant.png')">
+            <img src="images/databricks.png" alt="Datacamp Logo" class="cert-logo" onclick="openModal('images/databricks.png')">
+			<img src="images/mdpi.png" alt="MDPI" class="cert-logo" onclick="openModal('images/mdpi.png')">
+            <img src="images/aws_asc.png" alt="Databricks Logo" class="cert-logo" onclick="openModal('images/aws_asc.png')">
+            <img src="images/icis.png" alt="Datacamp Logo" class="cert-logo" onclick="openModal('images/icis.png')">
+            <img src="images/journal1.png" alt="Databricks Logo" class="cert-logo" onclick="openModal('images/journal1.png')">
+            <img src="images/journal2.png" alt="Datacamp Logo" class="cert-logo" onclick="openModal('images/journal2.png')">
+			
+			<img src="images/2260.png" alt="Datacamp Logo" class="cert-logo" onclick="openModal('images/2260.png')">
+            <img src="images/ieee.png" alt="Databricks Logo" class="cert-logo" onclick="openModal('images/ieee.png')">
+			
+			<img src="images/harvard_.png" alt="Datacamp Logo" class="cert-logo" onclick="openModal('images/harvard_.png')">
+            <img src="images/microsoft.png" alt="Databricks Logo" class="cert-logo" onclick="openModal('images/microsoft.png')">
+            <img src="images/mit.png" alt="Datacamp Logo" class="cert-logo" onclick="openModal('images/mit.png')">
+			
+			<img src="images/datacamp.png" alt="Databricks Logo" class="cert-logo" onclick="openModal('images/datacamp.png')">
+            <img src="images/columbia.png" alt="Datacamp Logo" class="cert-logo" onclick="openModal('images/columbia.png')">
+            <!-- Add more images as needed -->
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<!-- Modal Structure -->
+<div id="imageModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modalImage">
+    <div id="caption"></div>
+</div>			
+  
+			
+			<hr>
+			
+			<div class="row">
+				<h5>Professional Experience</h5>
+            <ul class="timeline">
+				    <li>
+    <div class="content">
+        <b>Assistant Professor</b> (2026 - Current)<br><span class="duration"></span>
+        <div>
+            Technologies: Federated Learning, Agentic AI, Quantum Cryptography.<br>
+			New Mexico Tech, U.S.<br>
+            Domain: Education and Research.
+        </div>
+    </div>
+</li>
+<hr>
+    <li>
+    <div class="content">
+        <b>Senior Research Engineer</b> (2021 - 2026)<br><span class="duration"></span>
+        <div>
+            Technologies: Generative AI, Machine Learning, Security and Privacy, Big Data.<br>
+			John Deere, U.S.<br>
+            Domain: Manufacturing Services.
+        </div>
+    </div>
+</li>
+<hr>
+<li>
+    <div class="content">
+        <b>Research Engineer</b> (2020 - 2021)<br><span class="duration"></span>
+        <div>
+            Technologies: Data Engineering, Data Processing, Visualizations, Automations.<br>
+			Vertava Health, U.S.<br>
+            Domain: Healthcare Services.
+        </div>
+    </div>
+</li>
+<hr>
+<li>
+    <div class="content">
+        <b>Graduate Research Intern</b> (2018 - 2020)<br><span class="duration"></span>
+        <div>
+            Technologies: Data Engineering, Machine Learning, Data Processing, Visualizations.<br>
+			Illinois Department of Public Health, U.S.<br>
+            Domain: Government Services.
+        </div>
+    </div>
+</li>
+<hr>
+<li>
+    <div class="content">
+        <b>Senior Software Engineer</b> (2015 - 2018)<br><span class="duration"></span>
+        <div>
+            Technologies: Data Structures, Big Data Tools, Programming, Automations.<br>
+			Google Inc<br>
+            Domain: Software Services.
+        </div>
+    </div>
+</li>
+<hr>
+<li>
+    <div class="content">
+        <b>Software Engineer</b> (2014 - 2015)<br><span class="duration"></span>
+        <div>
+            Technologies: Automations, Programming, Big Data.<br>
+			Meru Cabs (Mahindra Group), India.<br>
+            Domain: Transportation Services.
+        </div>
+    </div>
+</li>
+<hr>
+
+</ul>
+
+			</div>
+			<br/>
+
+		</div><!--/Center Column-->
+
+
+	  <!-- Right Column -->
+	  <div class="col-sm-3">
+	  
+	  <!-- Text Panel -->
+			<div class="card">
+				<div class="card-header p-b-0">
+					<h5 class="card-title"><i class="fa fa-quote-left" aria-hidden="true"></i> AI Quote</h5>
+				</div>
+
+				<div class="card-block">
+					<p class="card-text">“Artificial Intelligence is the new electricity; it's a partner in our quest for progress, transforming our dreams into reality and unlocking the potential of human creativity.." – Andrew Ng</p>
+				</div>
+			</div>
+	  
+	  <!-- Text Panel -->
+			<div class="card">
+				<div class="card-header p-b-0">
+					<h5 class="card-title">Certified Badges</h5>
+				</div>
+
+				<div class="card-block">
+					<ul class="social-icon">
+					<li><img src="images/databricks-b.png" alt="databricks badge" class="certs-logo" onclick="openModal('images/databricks-b.png')"></li>
+					<li><img src="images/badge.png" alt="Badge" class="certs-logo" onclick="openModal('images/badge.png')"></li>
+					<li><img src="images/aws-sl.png" alt="AWS SA" class="certs-logo" onclick="openModal('images/aws-sl.png')"></li>
+					<li><img src="images/aws-ml.png" alt="AWS ML" class="certs-logo" onclick="openModal('images/aws-ml.png')"></li>
+					
+					</ul>
+				</div>
+			</div>
+
+			
+			<!-- Form --> 
+			<div class="card">
+				<div class="card-header p-b-0">
+					<h5 class="card-title">
+						
+						Recognitions
+					</h5>
+				</div>
+				
+				<div class="card-block">
+    <i class="fa fa-trophy" aria-hidden="true"></i> Won the <b>Best Reviewer Award</b>: Recognized as a top <b>4%</b> reviewer among <b>497</b> total reviewers at <b><span style="color: #3A5C2D;">ICWSM 2025</span></b>.
+</div>
+
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Nominated for the <b><span style="color: #3A5C2D;">2020 Brain T. Milbrandt Memorial Award</span></b> for Academic and Professional Excellence, recognizing outstanding contributions to the field.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Featured in Illinois News for achieving <b>16th</b> place nationwide and <b>4th</b> place statewide in the <b><span style="color: #3A5C2D;">2022 Cyber Force Competition</span></b>.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Received <b>Outstanding Reviewer</b> recognition in top-rated conferences <b>Automotive UI 2024</b> and <b>Mensch und Computer 2024</b>.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Honored with the <b>2024 After Market Customer Support Vice President Award</b> from John Deere for our Product Service Center.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Honored with the <b>2024 CIO Global IT Impact Award</b> from John Deere for our Product Service Guru.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Honored with the <b>2024 Presidents Award</b> from John Deere for our Product Service Center.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Awarded a prestigious <b>scholarship</b> to pursue a Master’s degree at the University of Illinois.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Received global IT recognitions from Engineering Manager, Product Manager, and Senior Software Engineers at John Deere.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Selected to present at the <b>Business Insights and Analytics Conference</b> at the John Deere Conference for Advance RAG Application.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Received the <b>2024 GPSC Professional Development Award</b> from Southern Illinois University at Carbondale.
+				</div>
+				<div class="card-block">
+					<i class="fa fa-trophy" aria-hidden="true"></i> Selected as one of the presenters for John Deere’s prestigious <b>Global IT Tech Day Conference 2024</b>.
+				</div>
+
+				
+			</div>
+			
+
+			
+			<!-- Form --> 
+			<div class="card">
+				<div class="card-header p-b-0">
+					<h5 class="card-title">
+						
+						Education
+					</h5>
+				</div>
+				<div class="card-block">
+							<ul class="timeline">
+    <li>
+    <div class="content">
+        <b>Ph.D. - Southern Illinois University</b> (2022 - 2026)<br><span class="duration"></span>
+        <div>Dissertation: Secure, Adaptive, and Efficient Federated Learning for Resource-Constrained
+			6G Edge Intelligence<br>
+        </div>
+    </div>
+			</li>
+			<hr>
+			<li>
+				<div class="content">
+					<b>M.Sc. - University of Illinois</b> (2018 - 2020)<br><span class="duration"></span>
+					<div>Thesis: High-Risk Zip Code Identification for Lead Poisoning Through Predictive Analysis of
+Environmental Factors<br>
+					</div>
+				</div>
+			</li>
+			<hr>
+			<li>
+				<div class="content">
+					<b>B.Sc. - Jawaharlal Nehru University</b> (2010 - 2014)<br><span class="duration"></span>
+					<div>Thesis: Advancements in Ad-hoc Sensor Networks and Their Role in Enhancing Big Data-
+Driven Malware Detection Techniques<br>
+					</div>
+				</div>
+			</li>
+		
+
+</ul>
+					</div>
+			</div>
+			
+			
+
+ <link href="http://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"/>
+
+
+
+	  </div><!--/Right Column -->
+	</div><!--/container-fluid-->
+	
+	<footer>
+		    <div class="small-print">
+        	<div class="container">
+        		
+        		<p>Copyright &copy; Sai puppala </p>
+        	</div>
+        </div>
+	</footer>
+
+	
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js" integrity="sha384-THPy051/pYDQGanwU6poAc/hOdQxjnOEXzbT+OuUAFqNqFjL+4IGLBgCJC3ZOShY" crossorigin="anonymous"></script>
+
+    <!-- Tether -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.2.0/js/tether.min.js" integrity="sha384-Plbmg8JY28KFelvJVai01l8WyZzrYWG825m+cZ0eDDS1f7d/js6ikvy1+X+guPIB" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap 4 JavaScript. This is for the alpha 3 release of Bootstrap 4. This should be updated when Bootstrap 4 is officially released. -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.3/js/bootstrap.min.js" integrity="sha384-ux8v3A6CPtOTqOzMKiuo3d/DomGaaClxFYdCu2HPMBEkf6x2xiDyJ7gkXU0MWwaD" crossorigin="anonymous"></script>
+
+    <!-- Initialize Bootstrap functionality -->
+    <script>
+    // Initialize tooltip component
+    $(function () {
+      $('[data-toggle="tooltip"]').tooltip()
+    })
+
+    // Initialize popover component
+    $(function () {
+      $('[data-toggle="popover"]').popover()
+    })
+    </script> 
+    
+	<!-- Placeholder Images -->
+	<script src="js/holder.min.js"></script>
+	
+	<script>
+	
+	let currentIndex = 0; // Current index of the displayed image
+const images = document.querySelectorAll('.cert-logo'); // Get all images
+
+function scrollImages(direction) {
+    const imageCount = images.length;
+    
+    // Update the current index based on direction
+    currentIndex += direction;
+    
+    // Loop around if we go out of bounds
+    if (currentIndex < 0) {
+        currentIndex = imageCount - 1; // Go to the last image
+    } else if (currentIndex >= imageCount) {
+        currentIndex = 0; // Go to the first image
+    }
+    
+    // Scroll to the current image
+    const offset = -currentIndex * (images[0].offsetWidth + 20); // 20 is the margin
+    document.querySelector('.certification-images').style.transform = `translateX(${offset}px)`;
+}
+
+function openModal(imageSrc) {
+    const modal = document.getElementById("imageModal");
+    const modalImage = document.getElementById("modalImage");
+    modal.style.display = "block";
+    modalImage.src = imageSrc;
+}
+
+function closeModal() {
+    const modal = document.getElementById("imageModal");
+    modal.style.display = "none";
+}
+
+// Close the modal when clicking outside of the image
+window.onclick = function(event) {
+    const modal = document.getElementById("imageModal");
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
+
+
+
+function myFunction() {
+  var dots = document.getElementById("dots");
+  var moreText = document.getElementById("more");
+  var btnText = document.getElementById("myBtn");
+
+  if (dots.style.display === "none") {
+    dots.style.display = "inline";
+    btnText.innerHTML = "See more"; 
+    moreText.style.display = "none";
+  } else {
+    dots.style.display = "none";
+    btnText.innerHTML = "See less"; 
+    moreText.style.display = "inline";
+  }
+}
+</script>
+
+</html>
